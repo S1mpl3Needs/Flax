@@ -1,0 +1,13 @@
+{
+  "name": "Flax",
+  "version": "1.0.0",
+  "category:lossless": [
+    {
+      "id": "flax-monochrome-flac",
+      "name": "Flax (Monochrome FLAC)",
+      "version": "1.0.0",
+      "download": "monochrome.js",
+      "tags": ["FLAC", "Lossless", "Hi-Res", "No Server"]
+    }
+  ]
+}
