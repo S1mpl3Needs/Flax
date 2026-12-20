@@ -3,12 +3,7 @@
  * Zero-server static addon with failover, caching, and fast timeouts.
  */
 
-const INSTANCES = [
-  "https://eu-central.monochrome.tf",
-  "https://us-west.monochrome.tf",
-  "https://hifi-one.spotisaver.net",
-  "https://hifi-two.spotisaver.net"
-];
+const INSTANCES = ["[https://singapore-1.monochrome.tf](https://singapore-1.monochrome.tf)", "[https://frankfurt-1.monochrome.tf](https://frankfurt-1.monochrome.tf)", "[https://ohio-1.monochrome.tf](https://ohio-1.monochrome.tf)", "[https://api.monochrome.tf](https://api.monochrome.tf)", "[https://arran.monochrome.tf](https://arran.monochrome.tf)", "[https://triton.squid.wtf](https://triton.squid.wtf)"];
 
 const REQUEST_TIMEOUT_MS = 5000;
 const SEARCH_CACHE_TTL_MS = 2 * 60 * 1000;
